@@ -1,0 +1,8 @@
+cluster.name: mydatabase-es
+node.name: node-1
+path.data: /data/lizengxing/Mydatabase/es-data
+path.logs: /data/lizengxing/Mydatabase/es-logs
+network.host: 127.0.0.1
+http.port: 9200
+discovery.type: single-node
+xpack.security.enabled: false

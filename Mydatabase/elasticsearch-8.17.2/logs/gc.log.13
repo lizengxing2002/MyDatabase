@@ -1,0 +1,25 @@
+[2025-11-03T05:51:30.812+0000][1042194][info][gc,init] CardTable entry size: 512
+[2025-11-03T05:51:30.812+0000][1042194][info][gc     ] Using G1
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Version: 23+37-2369 (release)
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] CPUs: 144 total, 144 available
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Memory: 503G
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Large Page Support: Disabled
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] NUMA Support: Disabled
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Compressed Oops: Enabled (Non-zero disjoint base)
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Heap Region Size: 16M
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Heap Min Capacity: 31G
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Heap Initial Capacity: 31G
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Heap Max Capacity: 31G
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Pre-touch: Disabled
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Parallel Workers: 93
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Concurrent Workers: 23
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Concurrent Refinement Workers: 93
+[2025-11-03T05:51:30.853+0000][1042194][info][gc,init] Periodic GC: Disabled
+[2025-11-03T05:51:30.860+0000][1042194][info][gc,metaspace] CDS archive(s) mapped at: [0x00007ff2f6000000-0x00007ff2f6d8e000-0x00007ff2f6d8e000), size 14213120, SharedBaseAddress: 0x00007ff2f6000000, ArchiveRelocationMode: 1.
+[2025-11-03T05:51:30.860+0000][1042194][info][gc,metaspace] Compressed class space mapped at: 0x00007ff2f7000000-0x00007ff337000000, reserved size: 1073741824
+[2025-11-03T05:51:30.860+0000][1042194][info][gc,metaspace] Narrow klass base: 0x00007ff2f6000000, Narrow klass shift: 0, Narrow klass range: 0x100000000
+[2025-11-03T05:51:30.909+0000][1042194][info][gc,heap,exit] Heap
+[2025-11-03T05:51:30.909+0000][1042194][info][gc,heap,exit]  garbage-first heap   total reserved 32505856K, committed 32505856K, used 42105K [0x0000001001000000, 0x00000017c1000000)
+[2025-11-03T05:51:30.909+0000][1042194][info][gc,heap,exit]   region size 16384K, 3 young (49152K), 0 survivors (0K)
+[2025-11-03T05:51:30.909+0000][1042194][info][gc,heap,exit]  Metaspace       used 222K, committed 448K, reserved 1114112K
+[2025-11-03T05:51:30.909+0000][1042194][info][gc,heap,exit]   class space    used 6K, committed 128K, reserved 1048576K
